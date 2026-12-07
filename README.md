@@ -14,4 +14,10 @@ Fact less facts and accumulating snapshots solve problems that regular facts can
 Protect the core model and secure only what the requirements need.
 
 <img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/07b8e452-941a-4704-b3aa-b1865e75813a" />
+<img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/6210aecb-918d-4b17-a16d-d1f5a3e5e871" />
+<img width="292" height="736" alt="image" src="https://github.com/user-attachments/assets/060e5452-53db-4eab-8e99-fc7b6c5e11fb" />
+<img width="276" height="516" alt="image" src="https://github.com/user-attachments/assets/a90444b3-d083-4bc7-ad36-8dd4af26a499" />
+<img width="267" height="695" alt="image" src="https://github.com/user-attachments/assets/2482fe25-6b90-48cf-a40c-309239b83bc9" />
+
+
 
