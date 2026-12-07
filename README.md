@@ -12,3 +12,6 @@ Every column must earn its place because extra columns waste space and slow perf
 _key is a surrogate key created in Power BI and _id is the natural key from the source.
 Fact less facts and accumulating snapshots solve problems that regular facts can't.
 Protect the core model and secure only what the requirements need.
+
+<img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/07b8e452-941a-4704-b3aa-b1865e75813a" />
+
